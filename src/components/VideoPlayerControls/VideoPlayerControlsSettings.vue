@@ -84,6 +84,7 @@ import VideoPlayerControlsSettingsLayout from './VideoPlayerControlsSettingsLayo
 
 import { mapGetters, mapState, mapMutations } from 'vuex';
 import CustomToast from '../../service/utils/toast';
+import { sourceFlagEmojiToPng as convertSourceFlagEmojiToPng } from '../../service/utils/flagEmoji';
 
 export default {
   name: 'VideoPlayerControlsSettings',
@@ -178,24 +179,7 @@ export default {
       }
     },
     sourceFlagEmojiToPng(sourceId) {
-      let selectedSourceFlagEmojis = sourceId.match(
-        /[\uD83C][\uDDE6-\uDDFF][\uD83C][\uDDE6-\uDDFF]/g
-      );
-
-      // replace emojis  for img
-      selectedSourceFlagEmojis.forEach((emoji) => {
-        // get emoji flag code, example france=fr
-        let flagCode = Array.from(emoji, (codeUnit) => codeUnit.codePointAt())
-          .map((char) => String.fromCharCode(char - 127397).toLowerCase())
-          .join('');
-
-        sourceId = sourceId.replace(
-          emoji,
-          ` <img src='https://flagcdn.com/20x15/${flagCode}.png' alt="FlagEmoji"}>`
-        );
-      });
-
-      return sourceId;
+      return convertSourceFlagEmojiToPng(sourceId);
     },
   },
   mounted() {
