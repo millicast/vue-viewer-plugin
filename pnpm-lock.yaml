@@ -1046,8 +1046,8 @@ packages:
     resolution: {integrity: sha512-XleUoc9uwGXqjWwXaUTZAmzMcFZ5858QA2vvx1Ur5xIcixXIP+8LnFDgRplU30us6teqdlskFfu+ae4K79Ooew==}
     engines: {node: '>= 0.8.0'}
 
-  ua-parser-js@1.0.41:
-    resolution: {integrity: sha512-LbBDqdIC5s8iROCUjMbW1f5dJQTEFB1+KO9ogbvlb3nm9n4YHa5p4KTvFPWvh2Hs8gZMBuiB1/8+pdfe/tDPug==}
+  ua-parser-js@1.0.42:
+    resolution: {integrity: sha512-aJEnHmvqbgJ9BB5LNNApWxdALWqKVLqCJI5hYeDTO63gGhcHbS9dPcn77WoaFE6vkXTX/5P21yuM/G39p3r4Pg==}
     hasBin: true
 
   undici-types@7.24.6:
@@ -1347,7 +1347,7 @@ snapshots:
       re-emitter: 1.1.4
       semantic-sdp: 3.31.1
       transaction-manager: 2.1.7
-      ua-parser-js: 1.0.41
+      ua-parser-js: 1.0.42
       valibot: 1.5.0
     transitivePeerDependencies:
       - typescript
@@ -2097,7 +2097,7 @@ snapshots:
     dependencies:
       prelude-ls: 1.2.1
 
-  ua-parser-js@1.0.41: {}
+  ua-parser-js@1.0.42: {}
 
   undici-types@7.24.6: {}
 
